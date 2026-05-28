@@ -51,12 +51,7 @@ Je construis des solutions complètes de bout en bout — de l'API REST au dépl
 
 ## 📊 GitHub Stats
 
-![Anas's GitHub stats](https://github-readme-stats.vercel.app/api?username=anaskammoun1&show_icons=true&theme=tokyonight&cache_seconds=1800)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anaskammoun1&layout=compact&theme=tokyonight&cache_seconds=1800)
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=anaskammoun1&theme=tokyonight&hide_border=true)
-
 ---
 
 ## 📫 Me contacter
