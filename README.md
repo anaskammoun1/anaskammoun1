@@ -46,8 +46,6 @@ Je construis des solutions complètes de bout en bout — de l'API REST au dépl
 |--------|-------------|-------|
 | [🎓 Gestion des soutenances](https://github.com/anaskammoun1/gestion-soutenances) | App full-stack + chatbot IA (Ollama) | Spring Boot · Angular · MySQL · Docker |
 | [🌍 Système BI — Qualité de l'air](https://github.com/anaskammoun1/projet-bi) | Entrepôt de données + ETL + dashboards | PostgreSQL · Apache Hop · Metabase |
-| [🚗 SMART Events — Stage](https://github.com/anaskammoun1/smart-events) | Plateforme gestion événements automobiles | Spring Boot · Vue 3 · JWT · PostgreSQL |
-| [🗑️ Gestion déchets urbains](https://github.com/anaskammoun1/gestion-dechets) | Planification automatique des tournées | Spring Boot · Vue.js · MongoDB |
 
 ---
 
