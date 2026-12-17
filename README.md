@@ -1,7 +1,7 @@
 # Salut, je suis Anas Kammoun 👋
 
-🎓 Étudiant Ingénieur Informatique (IGL) @ ISIMS Sfax — Classé 2ème de promotion 3 années consécutives  
-📍 Sfax, Tunisie | 🔍 En recherche de stage PFA  
+🎓 Étudiant Ingénieur Informatique (IGL) @ ISIMS Sfax — Classé 2ème de promotion
+📍 Sfax, Tunisie | 🔍 En recherche de stage PFE
 
 ---
 
